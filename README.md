@@ -1,4 +1,4 @@
-# sharpybot
+# SHARPYBOT
 
 A personalized chess assistant built on a custom UCI chess engine and reinforcement learning. For players who want more than just the best move.
 
